@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
+    "check:lab": "node scripts/check-mappings.mjs && node scripts/check-studies.mjs && node scripts/check-legacy-mappings.mjs && node scripts/check-specimen.mjs && node scripts/check-lab-recovery.mjs",
+    "check:ux": "node scripts/check-site-ux.mjs && node scripts/check-garden-panels.mjs",
     "preview": "vite preview"
   },
   "dependencies": {

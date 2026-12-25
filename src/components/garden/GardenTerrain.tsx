@@ -114,12 +114,12 @@ export function GardenTerrain({ selected }: GardenTerrainProps) {
 
       <instancedMesh ref={grassRef} args={[undefined, undefined, grasses.length]} frustumCulled={false}>
         <coneGeometry args={[0.018, 0.28, 5]} />
-        <meshStandardMaterial roughness={0.88} vertexColors />
+        <meshStandardMaterial roughness={0.88} vertexColors={false} />
       </instancedMesh>
 
       <instancedMesh ref={stoneRef} args={[undefined, undefined, stones.length]} frustumCulled={false}>
         <circleGeometry args={[0.46, 9]} />
-        <meshStandardMaterial roughness={0.86} metalness={0.02} vertexColors />
+        <meshStandardMaterial color="#77858d" roughness={0.86} metalness={0.02} vertexColors={false} />
       </instancedMesh>
 
       <group position={[8.4, 6.3, -24]}>

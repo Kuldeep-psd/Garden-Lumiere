@@ -1,0 +1,89 @@
+.studies-page { max-width: 1320px; padding-top: 28px; }
+.studies-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 26px; }
+.study-back { display: inline-flex; gap: 7px; align-items: center; color: #b1c5aa; text-decoration: none; font-size: .8125rem; }
+.studies-heading h1 { margin: 12px 0 8px; font: 500 clamp(2.1rem, 4vw, 3.2rem)/1.05 "Cormorant Garamond", Georgia, serif; color: #edf1e4; }
+.studies-heading p { margin: 0; color: #aabcaa; font-size: .9375rem; }
+.study-review-badge { padding: 9px 12px; border: 1px solid #6a6844; border-radius: 3px; color: #dbd1a0; font-size: .75rem; white-space: nowrap; }
+.study-film-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 9px; margin-bottom: 29px; }
+.study-film-list button { display: flex; position: relative; flex-direction: column; gap: 14px; text-align: left; padding: 15px 13px; background: #101f17; color: #b9cbbb; border: 1px solid #354b3a; border-radius: 4px; font-size: .8125rem; line-height: 1.5; }
+.study-film-list button[aria-pressed="true"] { background: #253b26; color: #e0efca; border-color: #a2c17f; }
+.study-film-list button > svg { position: absolute; top: 16px; right: 12px; color: #c0db9d; }
+.study-film-list button:hover { border-color: #a2c17f; }
+.study-film-swatches { display: flex; }
+.study-film-swatches i { width: 19px; height: 19px; border-radius: 50%; border: 1px solid #193025; margin-right: -4px; }
+.study-selected-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; margin-bottom: 20px; }
+.study-selected-heading h2 { font: 500 2rem/1.1 "Cormorant Garamond", Georgia, serif; margin: 0 0 7px; }
+.study-selected-heading span { color: #a8bba9; font-size: .8125rem; }
+.study-selected-heading p { color: #99af9d; font-size: .8125rem; margin: 0; text-align: right; }
+.study-view-toolbar { display: flex; flex-wrap: wrap; gap: 13px; align-items: center; margin-bottom: 13px; }
+.study-view-toolbar > div { display: flex; padding: 4px; border: 1px solid #3b5141; border-radius: 4px; }
+.study-view-toolbar button { display: inline-flex; align-items: center; gap: 7px; border: none; border-radius: 2px; padding: 9px 12px; background: transparent; color: #aabeae; font-size: .8125rem; }
+.study-view-toolbar button[aria-pressed="true"] { color: #e2edce; background: #2a4128; }
+.study-view-toolbar > span { margin-left: auto; color: #9fb49d; font-size: .75rem; }
+.study-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.study-model { overflow: hidden; min-width: 0; border: 1px solid #344b3c; border-radius: 5px; background: radial-gradient(ellipse at 50% 43%, #213f30, #0e2118 74%); }
+.study-model.after { border-color: #6a8955; }
+.study-model-heading { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px; position: relative; z-index: 1; padding: 17px 20px 0; }
+.study-model-heading > span { color: #aac29e; font-size: .6875rem; letter-spacing: .1em; }
+.study-model-heading strong { font: 500 1.6rem "Cormorant Garamond", Georgia, serif; }
+.study-model-heading small { grid-column: 1 / -1; color: #99af9d; font-size: .75rem; }
+.study-model-canvas { height: 390px; }
+.study-model-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; padding: 13px 17px; border-top: 1px solid #304a37; color: #b7c9b0; font-size: .75rem; background: #101f1780; }
+.study-model-fallback { display: grid; align-items: center; height: 100%; padding: 30px; color: #b6c8b1; }
+.study-drag-hint { margin: 13px 0 31px; font-size: .75rem; color: #97ad9c; }
+.study-controls { border: 1px solid #3a513d; border-radius: 5px; padding: 25px; background: #0f1f16; }
+.study-controls-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 24px; }
+.study-controls-heading h2 { font: 500 1.9rem "Cormorant Garamond", Georgia, serif; margin: 0; }
+.study-controls-heading .eyebrow { margin-bottom: 5px; }
+.study-control-grid { display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 28px; }
+.study-source-controls { display: flex; flex-direction: column; align-items: stretch; }
+.study-source-controls > label { margin: 0 0 8px; color: #d0dec7; font-size: .875rem; }
+.study-source-controls > p { display: flex; gap: 8px; align-items: center; color: #bed6a5; margin: 10px 0 15px; font-size: .8125rem; }
+.study-source-controls > small { display: block; color: #a1b59f; font-size: .75rem; line-height: 1.6; margin: 10px 0 20px; }
+.study-source-controls > small:last-child { margin-bottom: 0; }
+.study-vein-button { display: flex; justify-content: space-between; align-items: center; padding: 9px 12px; color: #cedeb8; background: #273921; border: 1px solid #687c4c; border-radius: 3px; font-size: .8125rem; }
+.study-vein-button[aria-pressed="true"] { background: #394c25; color: #edf5c5; }
+.study-slider { display: block; margin: 0 0 26px; }
+.study-slider > span { display: flex; justify-content: space-between; gap: 12px; color: #ccdbc5; font-size: .875rem; }
+.study-slider output { color: #d1e8b7; font-size: 1.1rem; }
+.study-slider output small { color: #9cb094; font-size: .75rem; }
+.study-slider input { display: block; width: 100%; height: 19px; margin: 10px 0 7px; accent-color: #bfdc9b; cursor: pointer; }
+.study-slider > small { color: #9fb49d; font-size: .75rem; line-height: 1.6; display: block; }
+.study-palette-card { padding-left: 23px; border-left: 1px solid #354b35; }
+.study-palette-card h3 { margin: 0 0 17px; color: #e3ebd9; font: 500 1.6rem "Cormorant Garamond", Georgia, serif; }
+.study-palette-colors { display: flex; gap: 12px; }
+.study-palette-colors > div { display: grid; gap: 7px; }
+.study-palette-colors i { width: 43px; height: 43px; border-radius: 50%; border: 1px solid #ffffff20; }
+.study-palette-colors span { color: #bacbb4; font-size: .6875rem; }
+.study-palette-colors code { color: #91a789; font-size: .6875rem; }
+.study-palette-card > p:not(.eyebrow) { color: #b4c4ab; font-size: .875rem; margin: 18px 0 12px; }
+.study-palette-card > small { color: #96ac96; font-size: .75rem; line-height: 1.6; display: block; }
+.study-palette-card a { display: inline-flex; align-items: center; gap: 7px; margin-top: 14px; color: #c5d8ae; font-size: .75rem; text-underline-offset: 4px; }
+.study-reading { display: grid; grid-template-columns: 1fr 1.3fr; gap: 55px; padding: 44px 7px 25px; }
+.study-reading h2 { font: 500 2.1rem/1.1 "Cormorant Garamond", Georgia, serif; margin: 0 0 20px; }
+.study-reading p { font-size: .9375rem; color: #a8bda4; line-height: 1.7; }
+.study-reading strong { color: #d0dfc1; font-weight: 500; }
+.study-data-details table td:last-child { color: #cbdcb8; }
+.study-review-footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; padding: 30px 0; margin-top: 15px; color: #99af96; font-size: .8125rem; }
+.study-review-footer a { display: inline-flex; align-items: center; gap: 8px; color: #c6dbb2; text-decoration: none; }
+.study-workbench { position: relative; }
+.study-live-preview { position: sticky; top: 85px; z-index: 4; padding: 10px 0 1px; background: #08130f; }
+.study-live-preview .study-model-canvas { height: clamp(180px, 31vh, 360px); }
+.study-live-preview .study-drag-hint { margin: 9px 0 16px; }
+.studies-page .study-film-list { margin-bottom: 22px; }
+.studies-page .study-film-list button { padding-top: 11px; padding-bottom: 11px; gap: 7px; }
+@media (min-width: 1200px) {
+  .study-workbench { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 20px; align-items: start; }
+  .study-live-preview .study-model-canvas { height: clamp(260px, 43vh, 480px); }
+  .study-workbench .study-controls { padding: 20px 16px; }
+  .study-workbench .study-control-grid { grid-template-columns: 1fr; gap: 16px; }
+  .study-workbench .study-controls-heading { flex-wrap: wrap; gap: 10px; }
+  .study-workbench .study-controls-heading h2 { font-size: 1.6rem; }
+  .study-workbench .study-palette-card { border-left: 0; border-top: 1px solid #354b35; padding: 18px 0 0; }
+}
+@media (max-width: 620px) { .study-live-preview { top: 115px; } .study-live-preview .study-drag-hint { display: none; } .study-live-preview { padding-bottom: 10px; } .study-live-preview .study-model-heading { min-height: 91px; align-content: start; } }
+@media (max-height: 640px) { .study-live-preview { position: relative; top: 0; } }
+@media (min-width: 1200px) { .study-model-canvas { height: 435px; } }
+@media (max-width: 1020px) { .study-control-grid { grid-template-columns: 1fr 1fr; } .study-palette-card { grid-column: 1 / -1; border-top: 1px solid #354b35; border-left: 0; padding: 22px 0 0; } .study-palette-colors { float: right; margin: 0 0 12px 25px; } .study-film-list { grid-template-columns: repeat(3, 1fr); } .study-film-list button { gap: 9px; } }
+@media (max-width: 800px) { .studies-heading { flex-wrap: wrap; gap: 14px; } .study-model-canvas { height: 330px; } .study-selected-heading h2 { font-size: 1.8rem; } .study-view-toolbar > span { margin-left: 0; } .study-reading { gap: 28px; } .study-model-heading { padding: 14px 12px 0; } .study-selected-heading p { font-size: .75rem; } }
+@media (max-width: 580px) { .study-film-list { gap: 7px; } .study-film-list button { padding: 12px 9px; font-size: .75rem; } .study-film-list button > svg { right: 7px; top: 12px; } .study-selected-heading { flex-wrap: wrap; gap: 10px; } .study-selected-heading p { text-align: left; } .study-comparison { gap: 8px; } .study-model-canvas { height: 270px; } .study-model-heading { grid-template-columns: 1fr; gap: 4px; padding: 12px 10px 0; } .study-model-heading strong { font-size: 1.35rem; } .study-model-heading small { font-size: .6875rem; min-height: 29px; } .study-model-footer { padding: 10px; font-size: .6875rem; min-height: 69px; } .study-view-toolbar { gap: 8px; } .study-view-toolbar button { font-size: .75rem; padding: 9px 8px; gap: 5px; } .study-view-toolbar .study-reset-camera { padding-left: 0; } .study-control-grid { grid-template-columns: 1fr; gap: 26px; } .study-controls { padding: 20px 16px; } .study-controls-heading { align-items: flex-start; } .study-controls-heading h2 { font-size: 1.6rem; } .study-controls-heading .lab-button { font-size: .75rem; padding: 9px; min-height: 38px; } .study-reading { grid-template-columns: 1fr; gap: 0; padding-top: 35px; } .study-palette-colors { float: none; margin: 0; } }

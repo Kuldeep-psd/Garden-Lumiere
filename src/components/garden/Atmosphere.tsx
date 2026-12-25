@@ -41,13 +41,14 @@ export function Atmosphere({ selectedTarget }: AtmosphereProps) {
 
   useFrame(({ clock }) => {
     const time = clock.elapsedTime;
+    const motionTime = time * 3;
     if (pollenRef.current) {
-      pollenRef.current.rotation.y = time * 0.009;
-      pollenRef.current.position.y = Math.sin(time * 0.17) * 0.09;
+      pollenRef.current.rotation.y = motionTime * 0.009;
+      pollenRef.current.position.y = Math.sin(motionTime * 0.17) * 0.09;
     }
     if (fireflyRef.current) {
-      fireflyRef.current.rotation.y = -time * 0.014;
-      fireflyRef.current.position.y = Math.sin(time * 0.31) * 0.12;
+      fireflyRef.current.rotation.y = -motionTime * 0.014;
+      fireflyRef.current.position.y = Math.sin(motionTime * 0.31) * 0.12;
     }
     if (pollenMaterialRef.current) pollenMaterialRef.current.opacity = 0.28 + Math.sin(time * 0.33) * 0.09;
     if (fireflyMaterialRef.current) fireflyMaterialRef.current.opacity = 0.7 + Math.sin(time * 0.8) * 0.2;

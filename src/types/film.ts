@@ -36,7 +36,6 @@ export type Film = {
 
   personalRating: number;
   personalImpact?: number;
-  impactNote?: string;
 
   imdbId?: string;
   tmdbId?: number;

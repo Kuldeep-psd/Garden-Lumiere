@@ -7,7 +7,7 @@ type EntrySequenceProps = {
 };
 
 export function EntrySequence({ onBegin, onComplete }: EntrySequenceProps) {
-  const [ready, setReady] = useState(false);
+  const [ready, setReady] = useState(() => window.matchMedia("(prefers-reduced-motion: reduce)").matches);
   const [exiting, setExiting] = useState(false);
   const exitTimer = useRef<number>();
 
@@ -23,7 +23,7 @@ export function EntrySequence({ onBegin, onComplete }: EntrySequenceProps) {
     if (exiting) return;
     setExiting(true);
     onBegin();
-    exitTimer.current = window.setTimeout(onComplete, 1450);
+    exitTimer.current = window.setTimeout(onComplete, window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 1450);
   };
 
   return (
@@ -40,7 +40,7 @@ export function EntrySequence({ onBegin, onComplete }: EntrySequenceProps) {
         <div className="entry-footer">
           <p>One hundred films, remembered as a living nocturnal garden.</p>
           <button type="button" className="primary-button" onClick={enter} disabled={exiting}>
-            Enter the garden
+            {exiting ? "Entering…" : "Enter the garden"}
             <ArrowDownRight size={17} />
           </button>
         </div>

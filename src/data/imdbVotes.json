@@ -1,0 +1,802 @@
+{
+  "vivarium": {
+    "imdbId": "tt8368406",
+    "votes": 95767,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Vivarium",
+    "matchedYear": 2019
+  },
+  "the-wailing": {
+    "imdbId": "tt5215952",
+    "votes": 102056,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Wailing",
+    "matchedYear": 2016
+  },
+  "sleep": {
+    "imdbId": "tt8209702",
+    "votes": 8246,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Sleep",
+    "matchedYear": 2023
+  },
+  "the-zone-of-interest": {
+    "imdbId": "tt7160372",
+    "votes": 192441,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Zone of Interest",
+    "matchedYear": 2023
+  },
+  "the-reader": {
+    "imdbId": "tt0976051",
+    "votes": 275497,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Reader",
+    "matchedYear": 2008
+  },
+  "the-substance": {
+    "imdbId": "tt17526714",
+    "votes": 461223,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Substance",
+    "matchedYear": 2024
+  },
+  "the-iron-claw": {
+    "imdbId": "tt21064584",
+    "votes": 121816,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Iron Claw",
+    "matchedYear": 2023
+  },
+  "the-killing-of-a-sacred-deer": {
+    "imdbId": "tt5715874",
+    "votes": 218565,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Killing of a Sacred Deer",
+    "matchedYear": 2017
+  },
+  "mother": {
+    "imdbId": "tt5109784",
+    "votes": 270642,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Mother!",
+    "matchedYear": 2017
+  },
+  "pulp-fiction": {
+    "imdbId": "tt0110912",
+    "votes": 2465210,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Pulp Fiction",
+    "matchedYear": 1994
+  },
+  "it-follows": {
+    "imdbId": "tt3235888",
+    "votes": 304141,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "It Follows",
+    "matchedYear": 2014
+  },
+  "anatomy-of-a-fall": {
+    "imdbId": "tt17009710",
+    "votes": 237251,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Anatomy of a Fall",
+    "matchedYear": 2023
+  },
+  "the-nightingale": {
+    "imdbId": "tt4068576",
+    "votes": 41446,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Nightingale",
+    "matchedYear": 2018
+  },
+  "anand": {
+    "imdbId": "tt0066763",
+    "votes": 37883,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Anand",
+    "matchedYear": 1971
+  },
+  "the-lighthouse": {
+    "imdbId": "tt7984734",
+    "votes": 309146,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Lighthouse",
+    "matchedYear": 2019
+  },
+  "raging-bull": {
+    "imdbId": "tt0081398",
+    "votes": 413787,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Raging Bull",
+    "matchedYear": 1980
+  },
+  "blade-runner-2049": {
+    "imdbId": "tt1856101",
+    "votes": 767858,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Blade Runner 2049",
+    "matchedYear": 2017
+  },
+  "before-sunrise": {
+    "imdbId": "tt0112471",
+    "votes": 383675,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Before Sunrise",
+    "matchedYear": 1995
+  },
+  "before-sunset": {
+    "imdbId": "tt0381681",
+    "votes": 319391,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Before Sunset",
+    "matchedYear": 2004
+  },
+  "before-midnight": {
+    "imdbId": "tt2209418",
+    "votes": 188158,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Before Midnight",
+    "matchedYear": 2013
+  },
+  "perfect-days": {
+    "imdbId": "tt27503384",
+    "votes": 111320,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Perfect Days",
+    "matchedYear": 2023
+  },
+  "el-topo": {
+    "imdbId": "tt0067866",
+    "votes": 33589,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "El Topo",
+    "matchedYear": 1970
+  },
+  "jaggi": {
+    "imdbId": "tt16728368",
+    "votes": 561,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Jaggi",
+    "matchedYear": 2022
+  },
+  "portrait-of-a-lady-on-fire": {
+    "imdbId": "tt8613070",
+    "votes": 130032,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Portrait of a Lady on Fire",
+    "matchedYear": 2019
+  },
+  "uncle-boonmee-who-can-recall-his-past-lives": {
+    "imdbId": "tt1588895",
+    "votes": 19139,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Uncle Boonmee Who Can Recall His Past Lives",
+    "matchedYear": 2010
+  },
+  "white-sun": {
+    "imdbId": "tt3638644",
+    "votes": 1523,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "White Sun",
+    "matchedYear": 2016
+  },
+  "memoria": {
+    "imdbId": "tt8399288",
+    "votes": 12979,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Memoria",
+    "matchedYear": 2021
+  },
+  "antichrist": {
+    "imdbId": "tt0870984",
+    "votes": 146087,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Antichrist",
+    "matchedYear": 2009
+  },
+  "suzhou-river": {
+    "imdbId": "tt0234837",
+    "votes": 8727,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Suzhou River",
+    "matchedYear": 2000
+  },
+  "we-need-to-talk-about-kevin": {
+    "imdbId": "tt1242460",
+    "votes": 183411,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "We Need to Talk About Kevin",
+    "matchedYear": 2011
+  },
+  "animal": {
+    "imdbId": "tt13751694",
+    "votes": 118001,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Animal",
+    "matchedYear": 2023
+  },
+  "monkey-man": {
+    "imdbId": "tt9214772",
+    "votes": 101389,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Monkey Man",
+    "matchedYear": 2024
+  },
+  "mera-naam-joker": {
+    "imdbId": "tt0066070",
+    "votes": 5962,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "My Name Is Joker",
+    "matchedYear": 1970
+  },
+  "12-angry-men": {
+    "imdbId": "tt0050083",
+    "votes": 1001520,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "12 Angry Men",
+    "matchedYear": 1957
+  },
+  "the-thing": {
+    "imdbId": "tt0084787",
+    "votes": 534572,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Thing",
+    "matchedYear": 1982
+  },
+  "cemetery-of-splendour": {
+    "imdbId": "tt2818654",
+    "votes": 6046,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Cemetery of Splendor",
+    "matchedYear": 2015
+  },
+  "bones-and-all": {
+    "imdbId": "tt10168670",
+    "votes": 75731,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Bones and All",
+    "matchedYear": 2022
+  },
+  "challengers": {
+    "imdbId": "tt16426418",
+    "votes": 184188,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Challengers",
+    "matchedYear": 2024
+  },
+  "suspiria": {
+    "imdbId": "tt1034415",
+    "votes": 106441,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Suspiria",
+    "matchedYear": 2018
+  },
+  "when-harry-met-sally": {
+    "imdbId": "tt0098635",
+    "votes": 274873,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "When Harry Met Sally...",
+    "matchedYear": 1989
+  },
+  "beau-travail": {
+    "imdbId": "tt0209933",
+    "votes": 18691,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Beau Travail",
+    "matchedYear": 1999
+  },
+  "seemabaddha": {
+    "imdbId": "tt0067729",
+    "votes": 1540,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Company Limited",
+    "matchedYear": 1971
+  },
+  "the-tree-of-life": {
+    "imdbId": "tt0478304",
+    "votes": 193387,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Tree of Life",
+    "matchedYear": 2011
+  },
+  "the-shop-around-the-corner": {
+    "imdbId": "tt0033045",
+    "votes": 44695,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Shop Around the Corner",
+    "matchedYear": 1940
+  },
+  "mishima-a-life-in-four-chapters": {
+    "imdbId": "tt0089603",
+    "votes": 17206,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Mishima: A Life in Four Chapters",
+    "matchedYear": 1985
+  },
+  "nosferatu": {
+    "imdbId": "tt5040012",
+    "votes": 275863,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Nosferatu",
+    "matchedYear": 2024
+  },
+  "a-real-pain": {
+    "imdbId": "tt21823606",
+    "votes": 165988,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "A Real Pain",
+    "matchedYear": 2024
+  },
+  "the-seed-of-the-sacred-fig": {
+    "imdbId": "tt32178949",
+    "votes": 21150,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Seed of the Sacred Fig",
+    "matchedYear": 2024
+  },
+  "the-girl-with-the-needle": {
+    "imdbId": "tt10236164",
+    "votes": 20955,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Girl with the Needle",
+    "matchedYear": 2024
+  },
+  "mickey-17": {
+    "imdbId": "tt12299608",
+    "votes": 261945,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Mickey 17",
+    "matchedYear": 2025
+  },
+  "anora": {
+    "imdbId": "tt28607951",
+    "votes": 305993,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Anora",
+    "matchedYear": 2024
+  },
+  "look-back": {
+    "imdbId": "tt31711040",
+    "votes": 23961,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Look Back",
+    "matchedYear": 2024
+  },
+  "nadaaniyan": {
+    "imdbId": "tt30422937",
+    "votes": 16135,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Nadaaniyan",
+    "matchedYear": 2025
+  },
+  "monster": {
+    "imdbId": "tt23736044",
+    "votes": 43318,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Monster",
+    "matchedYear": 2023
+  },
+  "close-up": {
+    "imdbId": "tt0100234",
+    "votes": 27374,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Close-Up",
+    "matchedYear": 1990
+  },
+  "la-luna": {
+    "imdbId": "tt0079495",
+    "votes": 6011,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Luna",
+    "matchedYear": 1979
+  },
+  "eyes-wide-shut": {
+    "imdbId": "tt0120663",
+    "votes": 437841,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Eyes Wide Shut",
+    "matchedYear": 1999
+  },
+  "satantango": {
+    "imdbId": "tt0111341",
+    "votes": 14564,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Satantango",
+    "matchedYear": 1994
+  },
+  "sinners": {
+    "imdbId": "tt31193180",
+    "votes": 522779,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Sinners",
+    "matchedYear": 2025
+  },
+  "jai-bhim": {
+    "imdbId": "tt15097216",
+    "votes": 236211,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Jai Bhim",
+    "matchedYear": 2021
+  },
+  "malcolm-x": {
+    "imdbId": "tt0104797",
+    "votes": 112427,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Malcolm X",
+    "matchedYear": 1992
+  },
+  "in-the-mood-for-love": {
+    "imdbId": "tt0118694",
+    "votes": 191297,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "In the Mood for Love",
+    "matchedYear": 2000
+  },
+  "chungking-express": {
+    "imdbId": "tt0109424",
+    "votes": 113700,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Chungking Express",
+    "matchedYear": 1994
+  },
+  "blackkklansman": {
+    "imdbId": "tt7349662",
+    "votes": 317375,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "BlacKkKlansman",
+    "matchedYear": 2018
+  },
+  "nope": {
+    "imdbId": "tt10954984",
+    "votes": 322647,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Nope",
+    "matchedYear": 2022
+  },
+  "suzume": {
+    "imdbId": "tt16428256",
+    "votes": 65708,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Suzume",
+    "matchedYear": 2022
+  },
+  "princess-mononoke": {
+    "imdbId": "tt0119698",
+    "votes": 490387,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Princess Mononoke",
+    "matchedYear": 1997
+  },
+  "irreversible": {
+    "imdbId": "tt0290673",
+    "votes": 165275,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Irreversible",
+    "matchedYear": 2002
+  },
+  "la-haine": {
+    "imdbId": "tt0113247",
+    "votes": 231311,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "La haine",
+    "matchedYear": 1995
+  },
+  "the-dreamers": {
+    "imdbId": "tt0309987",
+    "votes": 142257,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Dreamers",
+    "matchedYear": 2003
+  },
+  "scott-pilgrim-vs-the-world": {
+    "imdbId": "tt0446029",
+    "votes": 500711,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Scott Pilgrim vs. the World",
+    "matchedYear": 2010
+  },
+  "hiroshima-mon-amour": {
+    "imdbId": "tt0052893",
+    "votes": 39826,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Hiroshima Mon Amour",
+    "matchedYear": 1959
+  },
+  "didi": {
+    "imdbId": "tt30319503",
+    "votes": 16714,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Dìdi",
+    "matchedYear": 2024
+  },
+  "lovely-rita": {
+    "imdbId": "tt0228536",
+    "votes": 792,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Lovely Rita",
+    "matchedYear": 2001
+  },
+  "summer-with-monika": {
+    "imdbId": "tt0046345",
+    "votes": 18054,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Summer with Monika",
+    "matchedYear": 1953
+  },
+  "about-love": {
+    "imdbId": "tt10483684",
+    "votes": 256,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "About Love",
+    "matchedYear": 2019
+  },
+  "swallow": {
+    "imdbId": "tt8372298",
+    "votes": 32847,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Swallow",
+    "matchedYear": 2019
+  },
+  "isle-of-dogs": {
+    "imdbId": "tt5104604",
+    "votes": 214370,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Isle of Dogs",
+    "matchedYear": 2018
+  },
+  "ponyo": {
+    "imdbId": "tt0876563",
+    "votes": 188863,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Ponyo",
+    "matchedYear": 2008
+  },
+  "reservoir-dogs": {
+    "imdbId": "tt0105236",
+    "votes": 1181037,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Reservoir Dogs",
+    "matchedYear": 1992
+  },
+  "jackie-brown": {
+    "imdbId": "tt0119396",
+    "votes": 408087,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Jackie Brown",
+    "matchedYear": 1997
+  },
+  "the-babadook": {
+    "imdbId": "tt2321549",
+    "votes": 272690,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Babadook",
+    "matchedYear": 2014
+  },
+  "the-wolf-of-wall-street": {
+    "imdbId": "tt0993846",
+    "votes": 1823420,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Wolf of Wall Street",
+    "matchedYear": 2013
+  },
+  "us": {
+    "imdbId": "tt6857112",
+    "votes": 399559,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Us",
+    "matchedYear": 2019
+  },
+  "ran": {
+    "imdbId": "tt0089881",
+    "votes": 154440,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Ran",
+    "matchedYear": 1985
+  },
+  "kiki-s-delivery-service": {
+    "imdbId": "tt0097814",
+    "votes": 191666,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Kiki's Delivery Service",
+    "matchedYear": 1989
+  },
+  "kill-bill-volume-1": {
+    "imdbId": "tt0266697",
+    "votes": 1323825,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Kill Bill: Vol. 1",
+    "matchedYear": 2003
+  },
+  "nights-of-cabiria": {
+    "imdbId": "tt0050783",
+    "votes": 57604,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Nights of Cabiria",
+    "matchedYear": 1957
+  },
+  "kill-bill-volume-2": {
+    "imdbId": "tt0378194",
+    "votes": 879661,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Kill Bill: Vol. 2",
+    "matchedYear": 2004
+  },
+  "ghost-in-the-shell": {
+    "imdbId": "tt0113568",
+    "votes": 176656,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Ghost in the Shell",
+    "matchedYear": 1995
+  },
+  "the-hateful-eight": {
+    "imdbId": "tt3460252",
+    "votes": 730466,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "The Hateful Eight",
+    "matchedYear": 2015
+  },
+  "death-proof": {
+    "imdbId": "tt1028528",
+    "votes": 336770,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Death Proof",
+    "matchedYear": 2007
+  },
+  "django-unchained": {
+    "imdbId": "tt1853728",
+    "votes": 1911644,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Django Unchained",
+    "matchedYear": 2012
+  },
+  "hot-milk": {
+    "imdbId": "tt17538632",
+    "votes": 3999,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Hot Milk",
+    "matchedYear": 2025
+  },
+  "once-upon-a-time-in-hollywood": {
+    "imdbId": "tt7131622",
+    "votes": 977313,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Once Upon a Time in... Hollywood",
+    "matchedYear": 2019
+  },
+  "whisper-of-the-heart": {
+    "imdbId": "tt0113824",
+    "votes": 84701,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Whisper of the Heart",
+    "matchedYear": 1995
+  },
+  "kpop-demon-hunters": {
+    "imdbId": "tt14205554",
+    "votes": 142642,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "KPop Demon Hunters",
+    "matchedYear": 2025
+  },
+  "funny-games": {
+    "imdbId": "tt0119167",
+    "votes": 99307,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Funny Games",
+    "matchedYear": 1997
+  },
+  "in-the-realm-of-the-senses": {
+    "imdbId": "tt0074102",
+    "votes": 25516,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "In the Realm of the Senses",
+    "matchedYear": 1976
+  },
+  "ocean-waves": {
+    "imdbId": "tt0108432",
+    "votes": 23911,
+    "sourceUrl": "https://datasets.imdbws.com/title.ratings.tsv.gz",
+    "checkedAt": "2026-09-08T19:27:50Z",
+    "matchedTitle": "Ocean Waves",
+    "matchedYear": 1993
+  }
+}

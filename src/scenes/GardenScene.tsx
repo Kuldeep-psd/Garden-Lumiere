@@ -2,14 +2,16 @@ import { Stars } from "@react-three/drei";
 import { useThree } from "@react-three/fiber";
 import gsap from "gsap";
 import { useEffect, useMemo } from "react";
-import { Vector3 } from "three";
 import type { Film } from "../types/film";
-import { placementForFilm, visualForFilm } from "../lib/mappings";
-import { renderSettings } from "../lib/performance";
+import { placementForFilm } from "../lib/mappings";
+import { flowerForFilm } from "../lib/flowerMapping";
+import { spaceGardenPlants } from "../lib/gardenLayout";
+import { focusForPlant } from "../lib/gardenFocus";
 import { GardenTerrain } from "../components/garden/GardenTerrain";
 import { Atmosphere } from "../components/garden/Atmosphere";
 import { FilmPlant } from "../components/plants/FilmPlant";
 import { CinematicRig } from "../components/garden/CinematicRig";
+import { useReducedMotion } from "../hooks/useReducedMotion";
 
 type GardenSceneProps = {
   films: Film[];
@@ -19,21 +21,22 @@ type GardenSceneProps = {
 };
 
 export function GardenScene({ films, entered, selectedFilm, onSelectFilm }: GardenSceneProps) {
-  const { camera } = useThree();
-  const settings = renderSettings;
+  const { camera, size } = useThree();
+  const reducedMotion = useReducedMotion();
   const plantedFilms = useMemo(
     () =>
-      films.map((film, index) => ({
+      spaceGardenPlants(films.map((film, index) => ({
         film,
         placement: placementForFilm(film, index, films.length),
-        visuals: visualForFilm(film),
-      })),
+        visuals: flowerForFilm(film),
+      }))),
     [films],
   );
   const selectedPlant = plantedFilms.find((plant) => plant.film.id === selectedFilm?.id);
-  const focusTarget = selectedPlant
-    ? selectedPlant.placement.position.clone().setY(selectedPlant.visuals.height * selectedPlant.visuals.scale * 0.68)
-    : null;
+  const selectedFocus = useMemo(() => selectedPlant
+    ? focusForPlant(selectedPlant, plantedFilms, size.width / size.height)
+    : null, [selectedPlant, plantedFilms, size.width, size.height]);
+  const focusTarget = selectedFocus?.target ?? null;
   useEffect(() => {
     if (!entered) {
       camera.position.set(4.2, 2.65, 8);
@@ -41,55 +44,52 @@ export function GardenScene({ films, entered, selectedFilm, onSelectFilm }: Gard
       return;
     }
 
-    if (!selectedPlant) {
-      gsap.to(camera.position, { x: 2.4, y: 7.2, z: 18.6, duration: 3.1, ease: "power3.inOut" });
+    const focus = selectedFocus?.position ?? { x: 2.4, y: 7.2, z: 18.6 };
+    if (reducedMotion) {
+      camera.position.set(focus.x, focus.y, focus.z);
       return;
     }
-
-    const target = selectedPlant.placement.position;
-    const outward = target.clone().sub(new Vector3(1.2, 0, -0.8)).setY(0);
-    if (outward.lengthSq() < 0.01) outward.set(0, 0, 1);
-    outward.normalize();
-    const tangent = new Vector3(-outward.z, 0, outward.x);
-    const focus = new Vector3(
-      target.x + outward.x * 4.25 + tangent.x * 0.9,
-      2.7 + selectedPlant.visuals.height * 0.5,
-      target.z + outward.z * 4.25 + tangent.z * 0.9,
-    );
-    gsap.to(camera.position, { x: focus.x, y: focus.y, z: focus.z, duration: 1.55, ease: "power3.inOut" });
-  }, [camera, entered, selectedPlant]);
+    const transition = gsap.to(camera.position, { x: focus.x, y: focus.y, z: focus.z, duration: selectedFocus ? 1.55 : 3.1, ease: "power3.inOut", overwrite: "auto" });
+    return () => { transition.kill(); };
+  }, [camera, entered, selectedFocus, reducedMotion]);
 
   useEffect(() => {
     const closeFocus = (event: KeyboardEvent) => {
-      if (event.key === "Escape") onSelectFilm(null);
+      if (event.key !== "Escape" || event.defaultPrevented || event.metaKey || event.ctrlKey || event.altKey || !selectedFilm) return;
+      if (document.querySelector('[aria-modal="true"]')) return;
+      const target = event.target as HTMLElement | null;
+      if (target?.isContentEditable || target?.closest('input, textarea, select, [contenteditable]:not([contenteditable="false"]), [role="combobox"], [role="listbox"], [role="menu"]')) return;
+      onSelectFilm(null);
     };
     window.addEventListener("keydown", closeFocus);
     return () => window.removeEventListener("keydown", closeFocus);
-  }, [onSelectFilm]);
+  }, [onSelectFilm, selectedFilm]);
 
   return (
     <>
-      <hemisphereLight args={["#8fe4d5", "#17251a", 1.05]} />
-      <ambientLight intensity={0.27} />
+      {/* Cool sky and moon-side highlights; the flowers supply their own quiet glow. */}
+      <hemisphereLight args={["#abd8db", "#132218", .95]} />
+      <ambientLight intensity={.22} />
       <directionalLight
         position={[-8, 12, 7]}
-        intensity={1.45}
-        color="#bceee5"
+        intensity={1.25}
+        color="#c8e7f0"
       />
+      <directionalLight position={[8.4, 10, -20]} intensity={.65} color="#cfddff" />
       <pointLight position={[8.4, 6.3, -20]} intensity={22} color="#ffd77c" distance={32} decay={2} />
-      <pointLight position={[-7, 3.5, 1]} intensity={8} color="#54e5c4" distance={18} decay={2} />
-      <pointLight position={[7, 2.8, 5]} intensity={7.5} color="#ff6684" distance={16} decay={2} />
+      <pointLight position={[-7, 3.5, 1]} intensity={6} color="#86c9d3" distance={18} decay={2} />
+      <pointLight position={[7, 2.8, 5]} intensity={4} color="#e8b3c8" distance={16} decay={2} />
       {selectedPlant && (
         <pointLight
-          position={[selectedPlant.placement.position.x, selectedPlant.visuals.height + 1.6, selectedPlant.placement.position.z]}
-          intensity={8}
-          color={selectedPlant.visuals.accent}
+          position={[selectedPlant.placement.position.x, selectedPlant.visuals.stemHeight + 1.6, selectedPlant.placement.position.z]}
+          intensity={1.8}
+          color="#d6eaff"
           distance={5.5}
           decay={2}
         />
       )}
 
-      <CinematicRig enabled={entered} selectedTarget={focusTarget} />
+      <CinematicRig enabled={entered} selectedTarget={focusTarget} reducedMotion={reducedMotion} />
 
       <group>
         <GardenTerrain selected={Boolean(selectedFilm)} />
@@ -105,7 +105,6 @@ export function GardenScene({ films, entered, selectedFilm, onSelectFilm }: Gard
               placement={placement}
               visuals={visuals}
               selected={selected}
-              detail={settings.detail}
               onSelect={onSelectFilm}
             />
           );

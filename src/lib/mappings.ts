@@ -1,3 +1,5 @@
+// Historical rendering values are retained for the before/after comparison only.
+// Production flowers use flowerMapping.ts. Genre families and garden placement are shared.
 import { Color, Vector3 } from "three";
 import type { Film } from "../types/film";
 import { clamp, lerp, normalize, seededRandom } from "./random";
@@ -40,7 +42,7 @@ export type PlantVisuals = {
   roughness: number;
 };
 
-const genreFamilies: Record<string, PlantFamily> = {
+export const genreFamilies: Record<string, PlantFamily> = {
   Horror: "thorn",
   Romance: "orchid",
   Drama: "bloom",
@@ -59,7 +61,7 @@ const genreFamilies: Record<string, PlantFamily> = {
   Western: "wild",
 };
 
-const dramaticSourceFamilies: Partial<Record<Film["sourceMaterial"], PlantFamily>> = {
+export const dramaticSourceFamilies: Partial<Record<Film["sourceMaterial"], PlantFamily>> = {
   Novel: "lotus",
   Novella: "lotus",
   Play: "iris",
@@ -74,7 +76,7 @@ const dramaticSourceFamilies: Partial<Record<Film["sourceMaterial"], PlantFamily
   Documentary: "wild",
 };
 
-const countryPalettes: Record<string, [string, string, string]> = {
+export const countryPalettes: Record<string, [string, string, string]> = {
   USA: ["#68c7ff", "#ff4f72", "#20523d"],
   France: ["#ff4775", "#3edbb1", "#23523d"],
   Japan: ["#ff82b5", "#39d9c0", "#20503e"],

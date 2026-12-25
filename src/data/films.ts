@@ -1,6 +1,8 @@
 import type { Film } from "../types/film";
+import { imdbVoteSnapshot } from "./imdbVotes";
 
-export const films: Film[] = [
+// Original supplied archive, including its historical generated public metrics.
+export const archiveFilms: Film[] = [
   {
     id: "vivarium",
     title: "Vivarium",
@@ -19,7 +21,6 @@ export const films: Film[] = [
     metacriticScore: 59,
     personalRating: 5,
     personalImpact: 4,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "the-wailing",
@@ -39,7 +40,6 @@ export const films: Film[] = [
     metacriticScore: 92,
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "sleep",
@@ -59,7 +59,6 @@ export const films: Film[] = [
     metacriticScore: 78,
     personalRating: 7,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-zone-of-interest",
@@ -80,7 +79,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-reader",
@@ -101,7 +99,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 5,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-substance",
@@ -122,7 +119,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Screenplay",
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-iron-claw",
@@ -143,7 +139,6 @@ export const films: Film[] = [
     keyAccolade: "NBR Best Ensemble",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-killing-of-a-sacred-deer",
@@ -164,7 +159,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Screenplay",
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "mother",
@@ -184,7 +178,6 @@ export const films: Film[] = [
     metacriticScore: 84,
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "pulp-fiction",
@@ -205,7 +198,6 @@ export const films: Film[] = [
     keyAccolade: "Palme d'Or / Oscar Winner",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "it-follows",
@@ -225,7 +217,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "anatomy-of-a-fall",
@@ -246,7 +237,6 @@ export const films: Film[] = [
     keyAccolade: "Palme d'Or / Oscar Winner",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-nightingale",
@@ -267,7 +257,6 @@ export const films: Film[] = [
     keyAccolade: "Venice Special Jury Prize",
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "anand",
@@ -288,7 +277,6 @@ export const films: Film[] = [
     keyAccolade: "Filmfare Best Film",
     personalRating: 6,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-lighthouse",
@@ -309,7 +297,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "raging-bull",
@@ -330,7 +317,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 10,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "blade-runner-2049",
@@ -351,7 +337,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 6,
     personalImpact: 6,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "before-sunrise",
@@ -371,7 +356,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "before-sunset",
@@ -392,7 +376,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "before-midnight",
@@ -413,7 +396,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "perfect-days",
@@ -434,7 +416,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Actor",
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "el-topo",
@@ -454,7 +435,6 @@ export const films: Film[] = [
     metacriticScore: 96,
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "jaggi",
@@ -474,7 +454,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "portrait-of-a-lady-on-fire",
@@ -495,7 +474,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Screenplay",
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "uncle-boonmee-who-can-recall-his-past-lives",
@@ -516,7 +494,6 @@ export const films: Film[] = [
     keyAccolade: "Palme d'Or Winner",
     personalRating: 8,
     personalImpact: 9,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "white-sun",
@@ -537,7 +514,6 @@ export const films: Film[] = [
     keyAccolade: "Venice Interfilm Award",
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "memoria",
@@ -558,7 +534,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Jury Prize",
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "antichrist",
@@ -579,7 +554,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Actress",
     personalRating: 5,
     personalImpact: 6,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "suzhou-river",
@@ -600,7 +574,6 @@ export const films: Film[] = [
     keyAccolade: "IFFR Tiger Award",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "we-need-to-talk-about-kevin",
@@ -620,7 +593,6 @@ export const films: Film[] = [
     metacriticScore: 78,
     personalRating: 7,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "animal",
@@ -640,7 +612,6 @@ export const films: Film[] = [
     metacriticScore: 43,
     personalRating: 2,
     personalImpact: 1,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "monkey-man",
@@ -660,7 +631,6 @@ export const films: Film[] = [
     metacriticScore: 81,
     personalRating: 7,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "mera-naam-joker",
@@ -681,7 +651,6 @@ export const films: Film[] = [
     keyAccolade: "Filmfare Best Director",
     personalRating: 9,
     personalImpact: 6,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "12-angry-men",
@@ -702,7 +671,6 @@ export const films: Film[] = [
     keyAccolade: "Golden Bear Winner",
     personalRating: 10,
     personalImpact: 6,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "the-thing",
@@ -722,7 +690,6 @@ export const films: Film[] = [
     metacriticScore: 91,
     personalRating: 8,
     personalImpact: 5,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "cemetery-of-splendour",
@@ -742,7 +709,6 @@ export const films: Film[] = [
     metacriticScore: 97,
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "bones-and-all",
@@ -763,7 +729,6 @@ export const films: Film[] = [
     keyAccolade: "Venice Silver Lion",
     personalRating: 5,
     personalImpact: 4,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "challengers",
@@ -783,7 +748,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "suspiria",
@@ -803,7 +767,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 8,
     personalImpact: 9,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "when-harry-met-sally",
@@ -824,7 +787,6 @@ export const films: Film[] = [
     keyAccolade: "BAFTA Best Screenplay",
     personalRating: 3,
     personalImpact: 3,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "beau-travail",
@@ -844,7 +806,6 @@ export const films: Film[] = [
     metacriticScore: 93,
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "seemabaddha",
@@ -865,7 +826,6 @@ export const films: Film[] = [
     keyAccolade: "National Film Award",
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-tree-of-life",
@@ -886,7 +846,6 @@ export const films: Film[] = [
     keyAccolade: "Palme d'Or Winner",
     personalRating: 8,
     personalImpact: 10,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-shop-around-the-corner",
@@ -906,7 +865,6 @@ export const films: Film[] = [
     metacriticScore: 67,
     personalRating: 6,
     personalImpact: 3,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "mishima-a-life-in-four-chapters",
@@ -927,7 +885,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Artistic Contribution",
     personalRating: 10,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "nosferatu",
@@ -947,7 +904,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "a-real-pain",
@@ -968,7 +924,6 @@ export const films: Film[] = [
     keyAccolade: "Sundance Screenwriting Award",
     personalRating: 6,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-seed-of-the-sacred-fig",
@@ -989,7 +944,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Special Prize",
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-girl-with-the-needle",
@@ -1010,7 +964,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Actress",
     personalRating: 7,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "mickey-17",
@@ -1030,7 +983,6 @@ export const films: Film[] = [
     metacriticScore: 90,
     personalRating: 8,
     personalImpact: 5,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "anora",
@@ -1051,7 +1003,6 @@ export const films: Film[] = [
     keyAccolade: "Palme d'Or Winner",
     personalRating: 8,
     personalImpact: 6,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "look-back",
@@ -1071,7 +1022,6 @@ export const films: Film[] = [
     metacriticScore: 96,
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "nadaaniyan",
@@ -1091,7 +1041,6 @@ export const films: Film[] = [
     metacriticScore: 40,
     personalRating: 1,
     personalImpact: 1,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "monster",
@@ -1112,7 +1061,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Screenplay",
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "close-up",
@@ -1132,7 +1080,6 @@ export const films: Film[] = [
     metacriticScore: 97,
     personalRating: 9,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "la-luna",
@@ -1152,7 +1099,6 @@ export const films: Film[] = [
     metacriticScore: 61,
     personalRating: 5,
     personalImpact: 2,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "eyes-wide-shut",
@@ -1172,7 +1118,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "satantango",
@@ -1192,7 +1137,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "sinners",
@@ -1212,7 +1156,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "jai-bhim",
@@ -1232,7 +1175,6 @@ export const films: Film[] = [
     metacriticScore: 86,
     personalRating: 7,
     personalImpact: 6,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "malcolm-x",
@@ -1253,7 +1195,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 8,
     personalImpact: 9,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "in-the-mood-for-love",
@@ -1274,7 +1215,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Actor",
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "chungking-express",
@@ -1294,7 +1234,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "blackkklansman",
@@ -1315,7 +1254,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 5,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "nope",
@@ -1335,7 +1273,6 @@ export const films: Film[] = [
     metacriticScore: 93,
     personalRating: 7,
     personalImpact: 7,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "suzume",
@@ -1355,7 +1292,6 @@ export const films: Film[] = [
     metacriticScore: 73,
     personalRating: 6,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "princess-mononoke",
@@ -1375,7 +1311,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "irreversible",
@@ -1395,7 +1330,6 @@ export const films: Film[] = [
     metacriticScore: 91,
     personalRating: 7,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "la-haine",
@@ -1416,7 +1350,6 @@ export const films: Film[] = [
     keyAccolade: "Cannes Best Director",
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "the-dreamers",
@@ -1436,7 +1369,6 @@ export const films: Film[] = [
     metacriticScore: 81,
     personalRating: 6,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "scott-pilgrim-vs-the-world",
@@ -1456,7 +1388,6 @@ export const films: Film[] = [
     metacriticScore: 91,
     personalRating: 7,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "hiroshima-mon-amour",
@@ -1477,7 +1408,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "didi",
@@ -1498,7 +1428,6 @@ export const films: Film[] = [
     keyAccolade: "Sundance Audience Award",
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "lovely-rita",
@@ -1518,7 +1447,6 @@ export const films: Film[] = [
     metacriticScore: 77,
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "summer-with-monika",
@@ -1538,7 +1466,6 @@ export const films: Film[] = [
     metacriticScore: 76,
     personalRating: 6,
     personalImpact: 6,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "about-love",
@@ -1558,7 +1485,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "swallow",
@@ -1578,7 +1504,6 @@ export const films: Film[] = [
     metacriticScore: 89,
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "isle-of-dogs",
@@ -1599,7 +1524,6 @@ export const films: Film[] = [
     keyAccolade: "Silver Bear Best Director",
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "ponyo",
@@ -1619,7 +1543,6 @@ export const films: Film[] = [
     metacriticScore: 83,
     personalRating: 7,
     personalImpact: 7,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "reservoir-dogs",
@@ -1639,7 +1562,6 @@ export const films: Film[] = [
     metacriticScore: 96,
     personalRating: 9,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "jackie-brown",
@@ -1660,7 +1582,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 8,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "the-babadook",
@@ -1680,7 +1601,6 @@ export const films: Film[] = [
     metacriticScore: 85,
     personalRating: 7,
     personalImpact: 6,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "the-wolf-of-wall-street",
@@ -1701,7 +1621,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Nominee",
     personalRating: 7,
     personalImpact: 4,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "us",
@@ -1721,7 +1640,6 @@ export const films: Film[] = [
     metacriticScore: 82,
     personalRating: 7,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "ran",
@@ -1742,7 +1660,6 @@ export const films: Film[] = [
     keyAccolade: "BAFTA Best Foreign Film",
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "kiki-s-delivery-service",
@@ -1762,7 +1679,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "kill-bill-volume-1",
@@ -1782,7 +1698,6 @@ export const films: Film[] = [
     metacriticScore: 92,
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "nights-of-cabiria",
@@ -1803,7 +1718,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 9,
     personalImpact: 9,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "kill-bill-volume-2",
@@ -1823,7 +1737,6 @@ export const films: Film[] = [
     metacriticScore: 97,
     personalRating: 8,
     personalImpact: 9,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "ghost-in-the-shell",
@@ -1843,7 +1756,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 8,
     personalImpact: 9,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "the-hateful-eight",
@@ -1864,7 +1776,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 7,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "death-proof",
@@ -1884,7 +1795,6 @@ export const films: Film[] = [
     metacriticScore: 59,
     personalRating: 3,
     personalImpact: 3,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "django-unchained",
@@ -1905,7 +1815,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 9,
     personalImpact: 7,
-    impactNote: "A confident bloom with clear shape, balanced glow, and a controlled trace.",
   },
   {
     id: "hot-milk",
@@ -1925,7 +1834,6 @@ export const films: Film[] = [
     metacriticScore: 40,
     personalRating: 1,
     personalImpact: 1,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "once-upon-a-time-in-hollywood",
@@ -1946,7 +1854,6 @@ export const films: Film[] = [
     keyAccolade: "Oscar Winner",
     personalRating: 6,
     personalImpact: 5,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
   {
     id: "whisper-of-the-heart",
@@ -1966,7 +1873,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 10,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "kpop-demon-hunters",
@@ -1986,7 +1892,6 @@ export const films: Film[] = [
     metacriticScore: 42,
     personalRating: 2,
     personalImpact: 1,
-    impactNote: "A restrained or uneasy growth that returns to stillness quickly.",
   },
   {
     id: "funny-games",
@@ -2006,7 +1911,6 @@ export const films: Film[] = [
     metacriticScore: 97,
     personalRating: 8,
     personalImpact: 8,
-    impactNote: "Its visible form is measured, but the underground pulse remains unusually strong.",
   },
   {
     id: "in-the-realm-of-the-senses",
@@ -2026,7 +1930,6 @@ export const films: Film[] = [
     metacriticScore: 98,
     personalRating: 9,
     personalImpact: 10,
-    impactNote: "A full bloom with a long afterglow; it keeps shaping the garden after the first encounter.",
   },
   {
     id: "ocean-waves",
@@ -2046,6 +1949,13 @@ export const films: Film[] = [
     metacriticScore: 75,
     personalRating: 6,
     personalImpact: 3,
-    impactNote: "A modest growth in the archive, held by one or two memorable impressions.",
   },
 ];
+
+// The garden uses verified audience counts; unknowns never fall back to estimates.
+export const films: Film[] = archiveFilms.map(film => ({
+  ...film,
+  imdbVotes: imdbVoteSnapshot[film.id]?.votes,
+  imdbId: imdbVoteSnapshot[film.id]?.imdbId,
+  posterUrl: `/posters/${film.id}.webp`,
+}));
