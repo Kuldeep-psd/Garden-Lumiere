@@ -1,6 +1,4 @@
 /** Editorial palettes; these are artistic choices, never measured film statistics.
- * Hue and lightness are preserved; pollen colors are unchanged.
- * Preserve these colors during geometry or atmosphere changes unless recoloring is requested.
  */
 export type FlowerPalette = { colors: [string, string, string]; name: string; note: string; method: "manual-curation"; reference?: string; referenceLabel?: string };
 export const flowerPalettes: Record<string, FlowerPalette> = {

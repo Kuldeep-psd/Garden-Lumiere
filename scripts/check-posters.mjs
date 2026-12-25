@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { createServer } from 'vite';
 
 const root = new URL('../', import.meta.url);
-const provenance = JSON.parse(await readFile(new URL('docs/reviews/2026-09-09-poster-provenance.json', root), 'utf8'));
+const provenance = JSON.parse(await readFile(new URL('docs/poster-sources.json', root), 'utf8'));
 const server = await createServer({ root: fileURLToPath(root), server: { middlewareMode: true, hmr: false, ws: false }, appType: 'custom', optimizeDeps: { noDiscovery: true } });
 try {
   const { films, archiveFilms } = await server.ssrLoadModule('/src/data/films.ts');

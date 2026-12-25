@@ -1,5 +1,12 @@
 {
   "name": "garden-lumiere",
+  "description": "A 3D garden where each of 100 films grows as its own flower",
+  "license": "MIT",
+  "author": "Kuldeep Singh",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kuldeep-psd/Garden-Lumiere.git"
+  },
   "private": true,
   "version": "0.1.0",
   "type": "module",
